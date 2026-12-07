@@ -12,6 +12,7 @@ const ambience = document.querySelector('#ambience');
 const finalSong = document.querySelector('#finalSong');
 const status = document.querySelector('#turnStatus');
 let started = false, opening = false, crankAngle = 0, lastAngle = null;
+video.muted = true;
 
 function openScene() {
   if (opening) return;
