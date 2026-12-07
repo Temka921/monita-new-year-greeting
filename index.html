@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#3d0012" />
+    <title>A New Year surprise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="stage intro-scene" id="giftScene" aria-labelledby="giftTitle">
+        <div class="stars" aria-hidden="true"></div>
+        <div class="intro-card">
+          <div class="stripe" aria-hidden="true"></div>
+          <h1 id="giftTitle">A New Year surprise</h1>
+          <p class="intro-copy">A little moment from your secret Monita, wrapped especially for you.</p>
+          <button class="open-button" id="openGift" type="button">Open your gift</button>
+          <p class="hint">Tap to unwrap</p>
+        </div>
+        <button class="gift" id="gift" type="button" aria-label="Open your New Year gift">
+          <span class="gift-lid"><i></i><b></b></span>
+          <span class="gift-box"><i></i><b></b></span>
+          <span class="tag">For you</span>
+        </button>
+      </section>
+
+      <section class="stage music-scene" id="musicScene" aria-labelledby="musicTitle" hidden>
+        <div class="music-card">
+          <div class="stripe" aria-hidden="true"></div>
+          <p class="from">Wind the memory</p>
+          <h2 id="musicTitle">Turn the music box</h2>
+          <p>Drag the brass handle in a circle, or tap it, to start your New Year message.</p>
+          <div class="music-box-wrap">
+            <div class="music-box" id="musicBox">
+              <div class="box-top"><div class="turntable"><span class="record-label">2027</span></div></div>
+              <div class="box-face"><span>Monita</span><span>New Year edition</span></div>
+              <div class="box-base"></div>
+              <button class="crank" id="crank" type="button" aria-label="Turn the music box handle"><span class="crank-arm"></span><span class="crank-knob"></span></button>
+            </div>
+            <div class="sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <p class="turn-status" id="turnStatus" aria-live="polite">Ready when you are</p>
+        </div>
+        <div class="video-frame" id="videoFrame">
+          <video id="greetingVideo" playsinline preload="metadata" poster=""><source src="assets/new-year-wishes.mp4" type="video/mp4" /></video>
+          <button class="video-play" id="videoPlay" type="button" aria-label="Play greeting video">Play message</button>
+        </div>
+      </section>
+
+      <section class="stage finale-scene" id="finalScene" aria-labelledby="finalTitle" hidden>
+        <div class="final-card">
+          <div class="stripe" aria-hidden="true"></div>
+          <p class="from">One more thing</p>
+          <h2 id="finalTitle">Additional part</h2>
+          <p class="final-copy">May the next year bring you good surprises, brave new stories, and people who make ordinary days feel special.</p>
+          <p class="signature">— from your secret Monita</p>
+          <button class="restart" id="restart" type="button">Play it again</button>
+        </div>
+        <div class="year-mark" aria-hidden="true">2027</div>
+      </section>
+    </main>
+    <audio id="ambience" loop preload="auto"><source src="assets/music-box-ambience.mp3" type="audio/mpeg" /></audio>
+    <audio id="finalSong" preload="auto"><source src="assets/final-song.mp3" type="audio/mpeg" /></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
